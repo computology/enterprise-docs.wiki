@@ -1,5 +1,3 @@
-# Uninstall
-
 ## WARNING
 
 It is *STRONGLY RECOMMENDED* that a final backup is taken prior to uninstalling
