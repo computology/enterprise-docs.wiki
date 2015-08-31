@@ -16,13 +16,11 @@ The installation of `packagecloud:enterprise` requires **no** extra software
 
 ## Installation Instructions
 
-1. Make sure you have `curl` installed on your system. It's possible
-that your system doesn't come with `curl` installed by default. We use this program to install the repository that contains
-`packagecloud:enterprise`, as outlined in #2.
+1. Consult your `packagecloud:enterprise` license for the following items: your repository install token, license key, and your API key.
 
-2. Install the `packagecloud:enterprise` repository on your system.
-   - Run the following bash script - [link to script](https://gist.github.com/armandocanals/0a47b468ecf112838d6e)
-   - `curl -s https://3b37305fa8c18522cc7f0b66d654e971a9b52e1c4393917a:@packagecloud.io/install/repositories/computology/packagecloud-enterprise/script.deb | sudo bash`
+2. Install the `packagecloud:enterprise` repository using the instructions emailed to you.
+
+
 
 3. Install the `packagecloud:enterprise` distribution from the repository installed in step 2.
    - `sudo apt-get install packagecloud`
