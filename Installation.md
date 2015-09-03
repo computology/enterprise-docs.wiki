@@ -58,7 +58,7 @@ In order to push packages to `packagecloud:enterprise` you will need to pass som
 
 1. Make sure you have `curl` installed for #2.
 
-2. `curl https://3b37305fa8c18522cc7f0b66d654e971a9b52e1c4393917a:@packagecloud.io/install/repositories/computology/packagecloud-enterprise/script.deb | sudo bash`
+2. `curl https:/:@packagecloud.io/install/repositories/computology/packagecloud-enterprise/script.deb | sudo bash`
 
 3. `sudo apt-get install packagecloud`
 
