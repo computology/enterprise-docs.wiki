@@ -1,71 +1,159 @@
 ## Overview
 The installation of `packagecloud:enterprise` requires **no** extra software
-  other than a supported operating system running on a machine with at least
-  2 GB of RAM. Follow the instructions listed below and be sure to have the
-  following credentials available:
+other than a supported operating system running on a machine with at least
+**2 GB of RAM**. Follow the instructions below to get started, it usually takes no more than 5 minutes.
 
-* AWS Credentials (AWS access key ID, AWS secret key)
+## Things you will need
 
-* `packagecloud:enterprise` license key
+* The `packagecloud:enterprise` license key that was emailed to you.
 
-* packageclod.io API token associated with the user who received the license
+* The [packageclod.io API token](https://packagecloud.io/api_token) associated with the user who received the license.
+
+* If using S3 for [Repository Storage](RepositoryStorage) or [Backups](Backups), you will need an [IAM user](S3) set up with an AWS access key and secret key.
+
+## If something goes wrong
+
+If you have any questions or issues with the installation, please contact [packgecloud.io support](mailto:support@packagecloud.io).
+
+## Package Installation
+
+1. Install the `packagecloud:enterprise` repository using the instructions emailed to you.
+
+2. Update the package manager cache.
+   * `$ apt-get update`
+
+3. Install `packagecloud` from the repository installed in step 1.
+
+   * `$ sudo apt-get install packagecloud`
+
+## Configuration
+
+Use your favorite editor (or config management software) to open `/etc/packagecloud/packagecloud.rb`, this is where all the configuration for `packagecloud:enterprise` lives.
+
+##### Domain
+* `external_url`: The URL and domain name that `packagecloud:enterprise` will be on. For example: `http://packages.example.org`. By default, it's set to the hostname of the machine, which may not be what you want.
+
+##### License Settings
+* `packagecloud_rails['enterprise_license_key']`: The license key that was emailed to you.
+
+* `packagecloud_rails['api_token']`: The [API Token](https://packagecloud.io/api_token) of the [packagecloud.io](https://pacakgecloud.io) account the license is registered to.
+
+##### GPG
+
+Be sure to check out the section on [GPG](GPG) if you plan on importing an existing key. If not, the install will generate one for you (recommended).
+
+* `packagecloud_gpg['email']`: The email address associated with the public key. Anyone who will import your public key will see this.
 
 
-  If you have any questions or issues with the installation,
-  please contact [support@packagecloud.io](mailto:support@packagecloud.io)
+##### Repository Storage
 
-## Installation Instructions
+You can choose to store your repository objects (like index files and packages) on [S3](S3) (recommended) or [Local Filesystem Storage](LocalFilesystemStorage).
 
-1. Consult your `packagecloud:enterprise` license for the following items: your repository install token, license key, and your API key.
+###### S3
 
-2. Install the `packagecloud:enterprise` repository using the instructions emailed to you.
+* `packagecloud_rails['aws_access_key']`: The access key of the [IAM user](IAM).
+
+* `packagecloud_rails['aws_secret_key']`: The secret key of the [IAM user](IAM).
+
+* `packagecloud_rails['aws_create_bucket']`: Whether we should try to create the given bucket on S3.
+
+* `packagecloud_rails['aws_repo_bucket_name']`: The name of the S3 bucket to use, must be **globally** unique across all of S3, so pick something specific.
+
+* `packagecloud_rails['aws_region']`: The AWS region for this bucket, for example: `us-west-2`
+
+###### Local Filesystem Storage
+
+*Note: only one Repository Storage backend may be configured at one time and migration between them is not currently supported.*
+
+* `packagecloud_rails['use_fs']`: Whether we should use the Local Filesystem for storage.
+
+* `packagecloud_rails['fs_root']`: Where to store the repository objects on the filesystem, the default is `/var/opt/packagecloud_storage` (recommended).
 
 
+#### Database
 
-3. Install the `packagecloud:enterprise` distribution from the repository installed in step 2.
-   - `sudo apt-get install packagecloud`
+*Skip if not configuring an external database.*
 
-4. Configure Your Installation:
-   - Edit `/etc/packagecloud/packagecloud.rb` as root
-     - Set the `external_url` to the url on which `packagecloud:enterprise` will be reachable. This will likely either be a subdomain or fqdn.
-     - Enter your `packagecloud_rails['enterprise_license_key'|'api_token']` associated with your `packagecloud:enterprise` account.
-     - Configure GPG Settings:
-         - Set the value of `packagecloud_gpg['email']` to the address associated with your `packagecloud:enterprise` installation.
-         - Change `packagecloud_gpg['realname'|'comment'|'expire_date'|'length']` so they are relevant to your business. Packagecloud will then generate a key for you based on these settings.
-         - For custom configurations, please read the comments inside `/etc/packagecloud/packagecloud.rb` under `GPG key settings`.
+You can configure an external database, such as [RDS](RDS), by setting the following options.
 
-     - Configure AWS Settings:
-         - Set your `packagecloud_rails['aws_access_key'|'aws_secret_key']` to match your AWS credentials.
-         - You are required to change the name of the `packagecloud_rails['aws_repo_bucket_name']` to a name of your choosing.
-         - If you set `packagecloud_rails['aws_create_bucket']` to true please ensure your IAM user has sufficient access rights to create buckets.
+*Note: The external database should be compatible with at least `mysql-5.5`.*
 
-5. Reconfigure `packagecloud:enterprise` with your newly configured settings:
-   - Run `sudo packagecloud-ctl reconfigure`
-   - *if you make changes to the `/etc/packagecloud/packagecloud.rb` file you must run the `packagecloud-ctl reconfigure` command*
+* `packagecloud_rails['database_host']`: The host running the database.
 
-## Installation Notes
-- `packagecloud-ctl reconfigure` can take a few minutes on its initial run since `packagecloud:enterprise`
-generates a 4096 bit private key for GPG signing purposes.
+* `packagecloud_rails['database_user']`: The user to connect as.
 
-- You should be able to visit the site in a browser by visiting the fqdn of the machine (http://your-fqdn-here.com).
+* `packagecloud_rails['database_password']`: The password to use.
 
-## Pushing a package to your own packagecloud
+* `packagecloud_rails['database_port']`: The port to use, for example `3306`.
+
+* `packagecloud_rails['database_name']`: Name of the database, will try be created if doesn't exist.
+
+#### Mailer/SMTP
+
+While configuring SMTP isn't strictly necessary, it's a good idea to do so, as password reset emails will not work otherwise.
+
+* `smtp['reply_to']`: The `reply_to` address to use for outgoing mail.
+* `smtp['from']`: The `from` address to use for outgoing mail.
+* `smtp['address']`: Address of the SMTP server.
+* `smtp['domain']`: The `domain` for the SMTP server.
+* `smtp['enable_starttls_auto']`: Whether to automatically start TLS (usually true).
+
+*Note: Comment the lines out below  to disable SMTP authentication completely.*
+
+* `smtp['authentication']`: Authentication type to use, for example `plain`
+* `smtp['user_name']`: The username to use.
+* `smtp['password']`: The password to use.
+
+#### Backups
+
+See our [Backups](Backups) section for more information.
+
+#### HTTPS
+
+See the [HTTPS](HTTPS) section for more information.
+
+## Creating users
+
+Now that we've fully configured our `packagecloud:enterprise` instance, let's add some users to our seed file.
+
+1. If [Mailer/SMTP](SMTP) wasn't configured above, you'll need to set an encrypted password for the users you add, otherwise a password reset link will be sent to that email.
+
+2. To encrypt a password, you use the `packagecloud-ctl encrypt-password` command.
+   * `$ packagecloud-ctl encrypt-password password123`
+
+3. Edit `/etc/packagecloud/users.yml` and create an entry using the password from step 2 (remove `password` field completely if [Mailer/SMTP]() was configured).
+
+   * `- {email: 'me@local.anctur.space', name: 'julio', password: '$2a$10$yi7irjvgHS8FA0pYUP3Yfuz6XoQlP9wZiGWA2RBM0uzxgFq4r8/Z6'}`
+
+4. Users are automatically loaded as part of `reconfigure` or `bootstrap-install` but you can run it manually if adding users in the future.
+
+   * `$ packagecloud-ctl load-users`
+
+Visit the [Users](Users) section for more information on user management (like deleting users).
+
+
+## Bootstrap
+
+1. If installing for the first time, you'll need to bootstrap the install. *Note: This step might take a few minutes if we are generating a GPG key.*
+
+   * `$ packagecloud-ctl bootstrap-install`
+
+2. Bootstrap the database (if you are not setting up a [frontend](HA))
+
+   * `$ packagecloud-ctl bootstrap-database`
+
+## Reconfigure
+
+We can run now run `reconfigure`, which is also what you run every time you make a change to `/etc/packagecloud/packagecloud.rb`.
+
+   * `$ packagecloud-ctl reconfigure`
+
+## Done!
+
+You should now be able to visit `external_url` and log in with the account created in `/etc/packagecloud/users.yml`.
+
 In order to push packages to `packagecloud:enterprise` you will need to pass some extra flags to the command line client. For example, to push to ubuntu trusty:
 
-`package_cloud push --url http://your-fqdn-here.com --config ~/.your-config  user/repo/ubuntu/trusty  /path/to/file.deb`
+   * `$ package_cloud push --url http://external_url --config ~/.your-config  user/repo/ubuntu/trusty  /path/to/file.deb`
 
-## TL;DR Instructions
-
-1. Make sure you have `curl` installed for #2.
-
-2. `curl https:/:@packagecloud.io/install/repositories/computology/packagecloud-enterprise/script.deb | sudo bash`
-
-3. `sudo apt-get install packagecloud`
-
-4. Edit (as root) `/etc/packagecloud/packagecloud.rb` -- you will
-need to fill in the GPG key information and your AWS credentials and
-bucket name. If you use IAM, make sure the user has sufficient
-privileges to create buckets. You can also manually create a bucket if
-you like and disable bucket creation.
-
-5. `sudo packagecloud-ctl reconfigure`
+Happy packaging!
