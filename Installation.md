@@ -9,7 +9,7 @@ other than a supported operating system running on a machine with at least
 
 * The [packageclod.io API token](https://packagecloud.io/api_token) associated with the user who received the license.
 
-* If using S3 for [Repository Storage](RepositoryStorage) or [Backups](Backups), you will need an [IAM user](S3) set up with an AWS access key and secret key.
+* If using S3 for [Repository Storage](Repository-Storage) or [Backups](Backups), you will need an [IAM user](S3) set up with an AWS access key and secret key.
 
 ## If something goes wrong
 
