@@ -47,13 +47,13 @@ Be sure to check out the section on [GPG](GPG) if you plan on importing an exist
 
 ##### Repository Storage
 
-You can choose to store your repository objects (like index files and packages) on [S3](S3) (recommended) or [Local Filesystem Storage](LocalFilesystemStorage).
+You can choose to store your repository objects (like index files and packages) on [S3](S3) (recommended) or [Local Filesystem Storage](Local-Filesystem-Storage).
 
 ###### S3
 
-* `packagecloud_rails['aws_access_key']`: The access key of the [IAM user](IAM).
+* `packagecloud_rails['aws_access_key']`: The access key of the [IAM user](S3).
 
-* `packagecloud_rails['aws_secret_key']`: The secret key of the [IAM user](IAM).
+* `packagecloud_rails['aws_secret_key']`: The secret key of the [IAM user](S3).
 
 * `packagecloud_rails['aws_create_bucket']`: Whether we should try to create the given bucket on S3.
 
