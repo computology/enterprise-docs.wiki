@@ -1,1 +1,6 @@
-User managment
+## Encrypting passwords
+
+
+## Adding users
+
+## Removing users
