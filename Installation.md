@@ -116,12 +116,12 @@ See the [HTTPS](HTTPS) section for more information.
 
 Now that we've fully configured our `packagecloud:enterprise` instance, let's add some users to our seed file.
 
-1. If [Mailer/SMTP](SMTP) wasn't configured above, you'll need to set an encrypted password for the users you add, otherwise a password reset link will be sent to that email.
+1. If Mailer/SMTP wasn't configured above, you'll need to set an encrypted password for the users you add, otherwise a password reset link will be sent to that email.
 
 2. To encrypt a password, you use the `packagecloud-ctl encrypt-password` command.
    * `$ packagecloud-ctl encrypt-password password123`
 
-3. Edit `/etc/packagecloud/users.yml` and create an entry using the password from step 2 (remove `password` field completely if [Mailer/SMTP]() was configured).
+3. Edit `/etc/packagecloud/users.yml` and create an entry using the password from step 2 (remove `password` field completely if Mailer/SMTP was configured).
 
    * `- {email: 'me@local.anctur.space', name: 'julio', password: '$2a$10$yi7irjvgHS8FA0pYUP3Yfuz6XoQlP9wZiGWA2RBM0uzxgFq4r8/Z6'}`
 
