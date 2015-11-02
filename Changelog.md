@@ -1,1 +1,56 @@
+*NOTE*: The changes summarized here are change affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
+
+# Current beta
+
+* Support for storing packages and repository metadata on the local hard disk instead of AWS S3
+* Add support for Elementary OS
+
+# 1.0.23
+
+* Fix a bug in the Fog library preventing users from issuing HEAD requests
+* Rearrange Debian package indexer to avoid race condition for packages with architecture type 'all'
+* Add Ubuntu Wily support
+* Add LinuxMint support
+* Add Raspbian support
+* Add mirroring information to repository pages
+* Several updates to install bash script, remove hostname use for public repos, provide os overrides
+* Update the manual install instructions to make them easier to read and follow
+* Fix minor bug in web-based package upload
+
+# 1.0.22
+
+* Add tcmalloc - reducing the memory use baseline by approximately 20%
+* Refactor and reorganize most of the javascript code in the app
+* Performance improvement for buffering large packages (> 350 mb)
+* Performance improvement for processing and storing data about large packages (> 350mb)
+* More error checking when generating config files used by installation scripts
+
+# 1.0.21
+
+* Fix NGINX route to prevent certain APIs from hitting the non-API worker processes
+* Pass through NGINX read timeout variable so users can adjust as needed
+* Update disallowed username list
+* Modify repository deletion to not queue a reindex
+* Minor performance enhancements in libraries that process Debian and RPM packages
+
+# 1.0.20
+
+* Modify enterprise installer to deal with fixing permissions on previous installations of enterprise
+* Add a set of bootstrap tasks to separate database creation and installation
+
+# 1.0.19
+
+* Fix bug in background delete jobs
+* Add buildkite documentation
+
+# 1.0.18
+
+* Bump openssl version
+
 # 1.0.17
+
+* Fixed some logging bugs affecting background job processing
+* Fix minor permissions bug during enterprise installation
+* Refactor background delete job
+* Add additional packagecloud-ctl commands for queue status and deletion
+* Bump openssl version
