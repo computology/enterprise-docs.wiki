@@ -1,4 +1,4 @@
-*NOTE*: The changes summarized here are change affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
+*NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
 # Current beta
 
