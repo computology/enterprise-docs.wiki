@@ -5,6 +5,11 @@
 * Support for storing packages and repository metadata on the local hard disk instead of AWS S3
 * Add support for Elementary OS
 
+# 1.0.24
+
+* Add Bundler tab to install page
+* Fix rubygem installation scripts for private repos
+
 # 1.0.23
 
 * Fix a bug in the Fog library preventing users from issuing HEAD requests
