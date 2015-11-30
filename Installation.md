@@ -20,11 +20,13 @@ If you have any questions or issues with the installation, please contact [packg
 1. Install the `packagecloud:enterprise` repository using the instructions emailed to you.
 
 2. Update the package manager cache.
-   * `$ apt-get update`
+   * *Ubuntu/Debian:* `$ apt-get update`
+   * *CentOS/RHEL:* `$ yum makecache`
 
 3. Install `packagecloud` from the repository installed in step 1.
 
-   * `$ sudo apt-get install packagecloud`
+   * *Ubuntu/Debian:* `$ sudo apt-get install packagecloud`
+   * *CentOS/RHEL:* `$ sudo yum install packagecloud`
 
 ## Configuration
 

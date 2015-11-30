@@ -60,7 +60,7 @@ To restore a backup, for example, a config backup located at `/var/opt/packagecl
 ## Restoring backup to a brand new computer
 The procedures for restoring a config and database backup are as follows:
 
-1) `apt-get install packagecloud` as usual but *do not run `sudo packagecloud-ctl reconfigure`*
+1) `apt-get install packagecloud` or `yum install packagecloud` as usual but *do not run `sudo packagecloud-ctl reconfigure`*
 
 2) copy the most recent `packagecloud-config-backup.tgz` file to the new server
 
