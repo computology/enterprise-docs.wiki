@@ -1,6 +1,9 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
-# 1.0.25
+# 1.0.26
+* Fixes regression introduced in 1.0.25 for private source file downloads
+
+# 1.0.25 (yanked)
 * Support for storing packages and repository metadata on the local hard disk instead of AWS S3
 * Add support for Elementary OS
 * Fix bug for subdomain in private repository bundler install scripts
