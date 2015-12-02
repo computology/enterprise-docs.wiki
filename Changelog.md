@@ -12,6 +12,7 @@
 
 * Add Bundler tab to install page
 * Fix rubygem installation scripts for private repos
+* Safeguards to prevent partially downloaded install scripts from running
 
 # 1.0.23
 
