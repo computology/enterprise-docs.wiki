@@ -1,5 +1,8 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.27
+* Updates openssl to 1.0.1q (https://www.openssl.org/news/secadv/20151203.txt)
+
 # 1.0.26
 * Fixes regression introduced in 1.0.25 for private source file downloads
 
