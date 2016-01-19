@@ -1,5 +1,9 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.29
+* CentOS 6 support
+* Fixes bug around mysql not starting up if mysql was already installed on host vm (in some cases)
+
 # 1.0.27
 * Updates openssl to 1.0.1q (https://www.openssl.org/news/secadv/20151203.txt)
 
