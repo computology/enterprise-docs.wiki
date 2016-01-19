@@ -1,6 +1,9 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
 # 1.0.29
+* Python support
+
+# 1.0.28
 * CentOS 6 support
 * Fixes bug around mysql not starting up if mysql was already installed on host vm (in some cases)
 
