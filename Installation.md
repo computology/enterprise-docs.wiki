@@ -76,9 +76,11 @@ You can choose to store your repository objects (like index files and packages) 
 
 *Skip if not configuring an external database.*
 
-You can configure an external database, such as [RDS](RDS), by setting the following options.
+You can configure an external database, such as [RDS](RDS), by setting the following options. The external database should be compatible with at least `mysql-5.5`
 
-*Note: The external database should be compatible with at least `mysql-5.5`.*
+**Note**: Make sure you have the timezone tables installed into your mysql database. Typically this is done by running the following command:
+`mysql_tzinfo_to_sql /usr/share/zoneinfo | mysql -u root mysql`
+
 
 * `packagecloud_rails['database_host']`: The host running the database.
 
