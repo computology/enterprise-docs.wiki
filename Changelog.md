@@ -1,5 +1,8 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.30
+* Updates openssl to 1.0.1s (https://www.openssl.org/news/secadv/20160301.txt)
+
 # 1.0.29
 * Python support
 
