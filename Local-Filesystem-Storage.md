@@ -2,7 +2,7 @@
 
 Because we hash directory and package paths, no more than `30,000` directories will ever exist inside of `packagecloud_rails['fs_root']`, making it safe to use `ext3` with a large amount of packages. But, feel free to use whichever you prefer.
 
-*Note: NFS or drbd should work also, but have not been tested as of writing.*
+*Note: NFS should work also, but has not been tested as of writing.*
 
 ## How do I take backups?
 
