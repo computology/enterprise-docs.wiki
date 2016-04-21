@@ -1,5 +1,9 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.32
+* Fix timezone SQL table import bug affecting new installs (upgrades are unaffected).
+* Fix typos in config and users.yml files.
+
 # 1.0.31
 * Cosmetic changes for displaying long package descriptions, additional package info (like size),
   website footer, page tiles, and more.
