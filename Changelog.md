@@ -1,5 +1,10 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.31
+* Cosmetic changes for displaying long package descriptions, additional package info (like size),
+  website footer, page tiles, and more.
+* Stats API for getting download stats and repository installation stats and docs.
+
 # 1.0.30
 * Updates openssl to 1.0.1s (https://www.openssl.org/news/secadv/20160301.txt)
 
