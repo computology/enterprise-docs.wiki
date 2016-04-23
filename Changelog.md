@@ -1,5 +1,17 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.33
+* Embedded install instructions
+* Better error messages for web uploads
+* Display checksums on package pages
+* Remove XZ support (see the [Release Notes](https://github.com/computology/enterprise-docs/wiki/Release-Notes))
+* Add SHA256 GPG signatures for recent Ubuntu and CentOS distributions
+* Allow users to remove themselves as collaborators from repositories
+* Fix a race condition in the Debian indexer for packages with architecture type all
+* Support RubyGems dependencies API endpoint
+* Added support for S3 Transfer Acceleration (see the [S3 guide](https://github.com/computology/enterprise-docs/wiki/S3))
+* Ruby bumped to 2.1.9 with back-ported patch to avoid [rare segmentation faults](https://bugs.ruby-lang.org/issues/12308)
+
 # 1.0.32
 * Fix timezone SQL table import bug affecting new installs (upgrades are unaffected).
 * Fix typos in config and users.yml files.
