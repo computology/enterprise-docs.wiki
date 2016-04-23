@@ -1,0 +1,13 @@
+# 1.0.33 (released: April 23, 2016)
+
+If you are installing packagecloud:enterprise for the first time, you do not need to perform any of the procedures listed below.
+
+## Upgrading
+
+If you are upgrading to packagecloud:enterprise 1.0.33, you should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
+Once that has been completed, there are two tasks you should run:
+
+1. `sudo packagecloud-ctl update-rubygems-checksums` -- This rake task will download each RubyGem file from your S3 bucket and re-process it to store additional checksums in the database. We've expanded the number of checksums we track and are now tracking SHA256 and SHA512. The length of time this process will take depends on your S3 connection speed and the number of RubyGems you have. Our production instance completed this operation for approximately 5000 RubyGems in about 10 minutes.
+
+2. `sudo packagecloud-ctl clear-xz-files` -- This rake task will remove all APT XZ compressed metadata files for each repository. We've decided to make this change as a result of a serious bug in APT which causes APT to fail to correctly decompresse XZ-compressed metadata resulting in confusing errors for users. You can read more about this bug [on our blog](http://blog.packagecloud.io/eng/2016/03/21/apt-hash-sum-mismatch/). This process will iterate through each repository on the system with XZ-compressed metadata first reindexing it, then deleting the left over XZ files from S3 and their records in the database. The time this operation takes depends on the number of packages in the repository and the number of repositories on the system.
