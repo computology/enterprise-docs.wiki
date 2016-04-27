@@ -1,5 +1,9 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.34
+* Fix `reindex_debs` rake task (additional specs were added to prevent future breakage of this task)
+* Fix a very rare bug when rending RPM Package details pages 
+
 # 1.0.33
 * Embedded install instructions
 * Better error messages for web uploads
