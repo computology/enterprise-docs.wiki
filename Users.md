@@ -18,9 +18,11 @@ Run `packagecloud-ctl load-users` to apply the changes.
 
 ## Adding users as collaborators on repositories
 
-To add a user as a collaborator, add a `collaborations` attribute to a user entry in `/etc/packagecloud/users.yml`. NOTE: The repository must already exist and must be specified as `:user/:repo` in the `collaborations` array:
+To add a new or existing user as a collaborator, add a `collaborations` attribute on the user entry in `/etc/packagecloud/users.yml`. NOTE: The repository receiving the collaborator must already exist and it must be specified as `:user/:repo` in the `collaborations` array:
 
    * `- {email: 'me@local.anctur.space', name: 'armando', password: '$2a$10$...', collaborations: ["packagecloud/enterprise"]}`
+
+Run `packagecloud-ctl load-users` to apply the changes.
 
 ## Removing users
 
