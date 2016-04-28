@@ -1,5 +1,14 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.35
+* Add repository collaborations to new and existing users by passing a list of repository paths (`:user/:repo`) to a user entry in the users seed file `/etc/packagecloud/users.yml`:
+
+```
+users:
+   - { email: 'tester@test.com', name: 'tester', password: 'encrypt_me', collaborations: ['user/repo'] }
+```
+
+
 # 1.0.34
 * Fix `reindex_debs` rake task (additional specs were added to prevent future breakage of this task)
 * Fix a very rare bug when rending RPM Package details pages 
