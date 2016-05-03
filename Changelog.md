@@ -1,5 +1,9 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.36
+* [Updates OpenSSL to 1.0.1t](https://www.openssl.org/news/secadv/20160503.txt)
+
+
 # 1.0.35
 * Add repository collaborations to new and existing users by passing a list of repository paths (`:user/:repo`) to a user entry in the users seed file `/etc/packagecloud/users.yml`:
 
