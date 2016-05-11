@@ -1,15 +1,22 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
 # 1.0.37 (released May 10, 2016)
+
+### Performance improvements
+
 * Performance improvement for Debian package indexer. Reindex times are significantly reduced for large (> 2000 package) repositories.
 * Improve performance of all package servers. The latency between making a request for a package via `apt-get`, `yum install`, `pip install`, and `gem install` and receiving a 302 has been reduced by 40-60%.
 * Improve performance of RPM indexer significantly. Repositories with large numbers of packages (> 2000 packages) will have the most noticeable speed increase.
-* Enabled SHA256 GPG signatures for Debian Wheezy and above (previously was only Debian Jessie and above).
+
+### New features
 * Search was rewritten from the ground up to be much faster and easier to use.
 * Added a badge to repository pages to indicate if a package is currently being indexed. Once the package is indexed, the badge disappears.
 * Added an "indexed" attribute to package API results.
 * Added "download_url" to package API results.
 * Added a delete button to package pages.
+* Enabled SHA256 GPG signatures for Debian Wheezy and above (previously was only Debian Jessie and above).
+
+### Bug fixes
 * Fix some broken javascript includes preventing certain front end panels from displaying properly
 * Fix a bug in the RPM indexer where noarch RPM would queue a reindex of the SRPM packages.
 * Fix authentication bug for the RubyGems dependency API. This (and only this) endpoint must be accessible with read tokens and not normal API tokens so that bundler can properly use the endpoint.
