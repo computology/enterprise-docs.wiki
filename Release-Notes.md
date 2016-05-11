@@ -1,3 +1,27 @@
+# 1.0.37 (released May 10, 2016)
+
+Numerous performance enhancements, bug fixes, and new features.
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
+# 1.0.36
+
+Update for [OpenSSL version 1.0.1t](https://www.openssl.org/news/secadv/20160503.txt).
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
+# 1.0.35
+
+Added the ability to specify repository collaborations in users.yml.
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
+# 1.0.34
+
+Fix for a very rare display bug and the reindex deb task.
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
 # 1.0.33 (released: April 23, 2016)
 
 If you are installing packagecloud:enterprise for the first time, you do not need to perform any of the procedures listed below.
