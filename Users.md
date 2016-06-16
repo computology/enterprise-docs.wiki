@@ -42,7 +42,7 @@ Run `packagecloud-ctl load-users` to apply the changes.
 
 ## Removing users
 
-To remove a user, find their row in `/etc/packagecloud/users.yml` and add `action: delete`.
+To remove a user, find their row in `/etc/packagecloud/users.yml` and add `action: 'delete'`.
 
 Attributes:
 ```
@@ -53,7 +53,7 @@ Attributes:
 ```
 
 Example:
-   * `- {email: 'me@local.anctur.space', name: 'julio', password: '$2a$10$...', action: delete}`
+   * `- {email: 'me@local.anctur.space', name: 'julio', password: '$2a$10$...', action: 'delete'}`
 
 Run `packagecloud-ctl load-users` to apply the changes.
 
