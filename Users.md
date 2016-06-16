@@ -49,7 +49,7 @@ Attributes:
   email: 'me@local.anctur.space', 
   name: 'julio', 
   password: '$2a$10$...', 
-  action: delete
+  action: 'delete'
 ```
 
 Example:
