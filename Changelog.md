@@ -1,5 +1,28 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.38 (released August 3, 2016)
+
+### New features
+
+* Java JAR support added.
+* Repository pages can now have markdown READMEs.
+* Package dependencies are now returned for each package when using the package show API.
+* Statistics API URLs are now returned for each package when using the package show API.
+* Allow the log level to be adjusted to prevent excessive logging. The default log level has been set to 'error' unless otherwise specified with `packagecloud_rails['log_level']` in `/etc/packagecloud/packagecloud.rb`.
+* Add support for Linux Mint 18.
+* Add support for Fedora 24.
+* Add support for the ppcel64 architecture for Debian packages.
+
+### Bug fixes
+
+* Fix rendering of package descriptions
+* Fix bad query that occasionally caused MySQL deadlock errors when marking packages as being indexed.
+* When a user on packagecloud:enterprise is disabled, all collaborations that user had are now deleted.
+* Allow python wheels with periods in the name to be uploaded.
+* Fix handling of ARM-architecture RPM packages.
+* Strip 4-byte UTF-8 characters from description fields to prevent a MySQL error on insertion.
+* Debian packages with unknown architectures are now rejected.
+
 # 1.0.37 (released May 10, 2016)
 
 ### Performance improvements
