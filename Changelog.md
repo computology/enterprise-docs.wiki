@@ -1,5 +1,16 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.39 (released August 10, 2016)
+
+### New features
+
+* Added a dialog for creating master tokens and read tokens from the web UI.
+
+### Bug fixes
+
+* Fixed a bug preventing certain RubyGem packages from being uploaded.
+* Fixed a bug preventing certain RubyGem packages from being deleted.
+
 # 1.0.38 (released August 3, 2016)
 
 ### New features
