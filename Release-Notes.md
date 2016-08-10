@@ -1,3 +1,9 @@
+# 1.0.39 (released August 10, 2016)
+
+Bug fix and a new feature.
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
 # 1.0.38 (released August 3, 2016)
 
 Several bug fixes and new features.
