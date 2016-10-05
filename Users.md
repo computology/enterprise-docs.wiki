@@ -24,6 +24,22 @@ Example:
 
 Run `packagecloud-ctl load-users` to apply the changes.
 
+## Skipping users
+
+To skip a user, add a row to `/etc/packagecloud/users.yml` with an email, name, and action set to `delete`.
+
+Attributes:
+```
+  email: 'skip@local.anctur.space', 
+  name: 'skipper', 
+  password: '$4a$2F$yi8irjvgHS8FA0pYUP3Yfuz6XoQlP9wZiGWA2RBM0uzxgFq2r4/F8',
+  action: 'delete'
+```
+Example:
+   * `- {email: 'skip@local.anctur.space', name: 'skipper', password: '$4a$2F$yi8irjvgHS8FA0pYUP3Yfuz6XoQlP9wZiGWA2RBM0uzxgFq2r4/F8', action: 'delete'}`
+
+Run `packagecloud-ctl load-users` to apply the changes.
+
 ## Adding users as collaborators on repositories
 
 To add a new or existing user as a collaborator, add a `collaborations` attribute on the user entry in `/etc/packagecloud/users.yml`. NOTE: The repository receiving the collaborator must already exist and it must be specified as `:user/:repo` in the `collaborations` array.
