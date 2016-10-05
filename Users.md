@@ -13,11 +13,16 @@ Example:
 
 To add a user, add a row to `/etc/packagecloud/users.yml` with their email and name.
 
+## Skipping users
+
+To skip a user, add a row to `/etc/packagecloud/users.yml` with an email, name, and action set to delete.
+
 Attributes:
 ```
   email: 'me@local.anctur.space', 
-  name: 'julio', 
-  password: '$2a$10$yi7irjvgHS8FA0pYUP3Yfuz6XoQlP9wZiGWA2RBM0uzxgFq4r8/Z6'
+  name: 'skipper', 
+  password: '$2a$10$yi7irjvgHS8FA0pYUP3Yfuz6XoQlP9wZiGWA2RBM0uzxgFq4r8/Z6',
+  action: 'delete'
 ```
 Example:
    * `- {email: 'me@local.anctur.space', name: 'julio', password: '$2a$10$yi7irjvgHS8FA0pYUP3Yfuz6XoQlP9wZiGWA2RBM0uzxgFq4r8/Z6'}`
