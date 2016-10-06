@@ -1,4 +1,10 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
+# 1.0.41 (released October 5, 2016)
+
+### Bug fixes
+
+* Skip the on-boarding process for users listed in `users.yml` that aren't already in the database by adding `action: 'delete'` to individual the user entry.
+
 # 1.0.40 (released September 22, 2016)
 
 ### Bug fixes
