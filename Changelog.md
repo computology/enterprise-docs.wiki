@@ -1,4 +1,11 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
+
+# 1.0.42 (released October 17, 2016)
+
+### New Features
+
+* Minor tweaks to better support http/https proxying, such as when using Amazon Elastic Load Balancer.
+
 # 1.0.41 (released October 5, 2016)
 
 ### Bug fixes
