@@ -1,3 +1,29 @@
+# 1.0.43 (released November 4, 2016)
+
+Several new features and bug fixes.
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
+Note that Acquire-by-hash metadata will be generated on the next reindex of the repository. Users who want to take advantage of this feature will need to either upload a package to their repository or trigger a reindex using `packagecloud-ctl`. 
+
+# 1.0.42 (released October 17, 2016)
+
+Minor feature tweak.
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
+# 1.0.41 (released October 5, 2016)
+
+Bug fix.
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
+# 1.0.40 (released September 22, 2016)
+
+OpenSSL security release.
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
 # 1.0.39 (released August 10, 2016)
 
 Bug fix and a new feature.
