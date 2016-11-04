@@ -1,5 +1,29 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.43 (released November 4, 2016)
+
+### New Features
+
+* New architectures for RPM: `cortexa9hf_vfp_neon`, `snarc_soca9`
+
+* New architectures for Debian: `arm64`
+
+* [SBT and Scala support](http://blog.packagecloud.io/eng/2016/08/22/sbt-snapshot-deploys-and-fatjar-support/)
+
+* [Acquire-by-hash support for APT repositories](http://blog.packagecloud.io/eng/2016/09/27/fixing-apt-hash-sum-mismatch-consistent-apt-repositories/). You can take advantage of this feature right away using our back ported APT clients for `ubuntu/precise` and `ubuntu/trusty`, see our post for details: http://blog.packagecloud.io/eng/2016/10/17/apt-by-hash-backport-ubuntu-trusty-precise/
+
+* [OpenSuse support (zypper)](http://blog.packagecloud.io/eng/2016/10/17/support-for-zypper-opensuse-suse-enterprise/)
+
+* Yocto Linux support (Poky)
+
+### Bug fixes
+
+* Better error handling during uploads
+* Python repositories are now reindexed when renamed
+
+
+
+
 # 1.0.42 (released October 17, 2016)
 
 ### New Features
