@@ -1,5 +1,13 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 
+# 1.0.44 (released November 14, 2016)
+
+### Bug fixes
+
+* Extremely long package descriptions are now truncated before save
+
+* Fixes `gpg.key` URL in Proxy Configuration
+
 # 1.0.43 (released November 4, 2016)
 
 ### New Features
