@@ -1,3 +1,5 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
 ## Overview
 
 The packagecloud backup system currently handles 2 kinds of backups:
