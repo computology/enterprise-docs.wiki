@@ -1,3 +1,5 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
 ## Choosing a Repository Storage Backend
 
 *Warning: There is no way to migrate between repository storage backends, what you chose during setup is final, unless you start over again*
