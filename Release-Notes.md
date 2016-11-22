@@ -1,3 +1,11 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
+# 1.0.45 (released November 22, 2016)
+
+Several new features and bug fixes.
+
+No special tasks required for upgrade. You should follow the normal [upgrade procedures](https://github.com/computology/enterprise-docs/wiki/Upgrading).
+
 # 1.0.44 (released November 14, 2016)
 
 Several new features and bug fixes.
