@@ -1,3 +1,5 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
 ## Overview
 The installation of `packagecloud:enterprise` requires **no** extra software
 other than a supported operating system running on a machine with at least
