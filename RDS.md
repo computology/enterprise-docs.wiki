@@ -1,3 +1,5 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
 ## Recommended Settings
 
 We recommended the following setup for [Amazon RDS](https://aws.amazon.com/rds/):
