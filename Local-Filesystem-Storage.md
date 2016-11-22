@@ -1,3 +1,6 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
+
 ## What filesystem should I use?
 
 Because we hash directory and package paths, no more than `30,000` directories will ever exist inside of `packagecloud_rails['fs_root']`, making it safe to use `ext3` with a large amount of packages. But, feel free to use whichever you prefer.
