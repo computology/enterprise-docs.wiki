@@ -1,3 +1,5 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
 # Job control
 
 packagecloud:enterprise runs several processes as part of its normal operation. These services can be stopped or started using the `packagecloud-ctl` command line tool.
