@@ -1,4 +1,9 @@
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
+# 1.0.45 (released November 22, 2016)
+
+### New Features
+
+* Support for external Redis
 
 # 1.0.44 (released November 14, 2016)
 
