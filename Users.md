@@ -1,3 +1,5 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
 ## Static Password or Password Reset?
 
 If a password is omitted from an entry in `/etc/packagecloud/users.yml`, it will attempt mail that user a password reset link instead (make sure Mailer/SMTP is properly configured).
