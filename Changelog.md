@@ -1,9 +1,12 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
 *NOTE*: The changes summarized here are affecting only packagecloud:enterprise from release to release. Changes affecting the packagecloud.io website are not reflected below.
 # 1.0.45 (released November 22, 2016)
 
 ### New Features
 
 * Support for external Redis
+* [Moved the enterprise documentation to a new home](https://packagecloud.atlassian.net/wiki/spaces/ENTERPRISE)
 
 # 1.0.44 (released November 14, 2016)
 
