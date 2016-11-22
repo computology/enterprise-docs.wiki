@@ -1,3 +1,5 @@
+## We've moved! Please visit our [new wiki](https://packagecloud.atlassian.net/wiki/display/ENTERPRISE/Documentation+Home) and update your bookmarks.
+
 ## WARNING
 
 It is *STRONGLY RECOMMENDED* that a final backup is taken prior to uninstalling
